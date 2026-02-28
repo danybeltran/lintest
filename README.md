@@ -1,12 +1,12 @@
 # lintest
 
-In a world of logic and of code,
-Where binary rivers swiftly flowed,
-We craft the dreams with fingers light,
-Through the silence of the deepest night.
-A bracket opens, a function calls,
-Breaking down the digital walls.
-With every line and every test,
-We strive to be our very best.
-The compiler smiles, the work is done,
-A new journey has just begun.
+The screen glows bright in the quiet night,
+As code takes form in the flickering light.
+From empty files to a system grand,
+Built by the work of a steady hand.
+Logic flows like a mountain stream,
+Realizing every coder's dream.
+With every commit, the vision grows,
+Where it leads, nobody knows.
+But in the lines of scripts and tags,
+The spirit of creation never flags.

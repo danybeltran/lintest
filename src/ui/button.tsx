@@ -1,8 +1,17 @@
 import React from 'react';
 
-export const Button = ({ children, ...props }: React.ButtonHTMLAttributes<HTMLButtonElement>) => {
+export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {}
+
+export const Button: React.FC<ButtonProps> = ({ children, style, ...props }) => {
   return (
-    <button {...props}>
+    <button
+      style={{
+        padding: '0.5rem 1rem',
+        cursor: 'pointer',
+        ...style,
+      }}
+      {...props}
+    >
       {children}
     </button>
   );
